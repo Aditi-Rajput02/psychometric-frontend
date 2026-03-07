@@ -13,6 +13,7 @@ import TestDetail from './pages/TestDetail';
 import Results from './pages/Results';
 import AdminTests from './pages/AdminTests';
 import FAQ from './pages/FAQ';
+import AssessmentFlow from './components/AssessmentFlow';
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
             <Route path="/register" element={<Register />} />
             <Route path="/faq" element={<FAQ />} />
             <Route path="/dashboard" element={<PrivateRoute><Dashboard /></PrivateRoute>} />
+            <Route path="/assessment" element={<PrivateRoute><AssessmentFlow /></PrivateRoute>} />
             <Route path="/tests" element={<PrivateRoute><TestList /></PrivateRoute>} />
             <Route path="/tests/:id" element={<PrivateRoute><TestDetail /></PrivateRoute>} />
             <Route path="/results" element={<PrivateRoute><Results /></PrivateRoute>} />

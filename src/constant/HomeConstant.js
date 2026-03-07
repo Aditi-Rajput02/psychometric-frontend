@@ -18,28 +18,34 @@ export const features = [
 
 export const assessments = [
   {
+    icon: "🎯",
+    title: "Comprehensive Career Assessment",
+    text: "Complete 6-dimensional assessment covering Interest, Aptitude, Personality, Values, Academic Strength & Future Scope for personalized career recommendations.",
+    color: "#667eea"
+  },
+  {
     icon: "🧩",
     title: "Multiple Intelligence",
     text: "Discover your unique intelligence types across 8 domains.",
-    color: "#667eea"
+    color: "#764ba2"
   },
   {
     icon: "📚",
     title: "Learning Styles",
     text: "Find your preferred way to learn and acquire new skills.",
-    color: "#764ba2"
+    color: "#f093fb"
   },
   {
     icon: "💼",
     title: "Career Guidance",
     text: "Explore suitable career paths based on your profile.",
-    color: "#f093fb"
+    color: "#4facfe"
   },
   {
     icon: "❤️",
     title: "Relationships",
     text: "Understand attachment styles and relationship patterns.",
-    color: "#4facfe"
+    color: "#00d2d3"
   }
 ];
 
@@ -80,4 +86,13 @@ export const reviews = [
     role: "Entrepreneur",
     text: "Smooth experience and instant results. Excellent platform!"
   }
+];
+
+export const ASSESSMENT_TYPES = [
+  { key: 'interest', title: 'Interest Assessment', description: 'Discover your career interests across different domains' },
+  { key: 'aptitude', title: 'Aptitude Assessment', description: 'Evaluate your natural abilities and aptitudes' },
+  { key: 'personality', title: 'Personality Assessment', description: 'Understand your personality traits and work preferences' },
+  { key: 'values', title: 'Values Assessment', description: 'Identify your core values and what matters most to you in a career' },
+  { key: 'academicStrength', title: 'Academic Strength Assessment', description: 'Evaluate your academic strengths and preferred learning areas' },
+  { key: 'futureScope', title: 'Future Scope Assessment', description: 'Explore your vision for the future and long-term career goals' }
 ];

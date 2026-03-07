@@ -17,7 +17,7 @@ const Home = () => {
 
             <div style={{display:'flex', gap:10}}>
               <Link to="/register" className="btn-primary"> Get Started</Link>
-              <Link to="/tests" className='btn-outline'> Browse Tests</Link>
+              <Link to="/assessment" className='btn-outline'> Comprehensive Assessment</Link>
             </div>
           </div>
         </div>

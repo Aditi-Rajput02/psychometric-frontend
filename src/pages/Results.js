@@ -26,8 +26,8 @@ const Results = () => {
       <ul className="result-list">
         {results.map((r) => (
           <li key={r._id}>
-            <strong>{r.test.title}</strong>
-            <div className="meta">Score: {r.score} · Taken: {new Date(r.createdAt).toLocaleDateString()}</div>
+            <strong>{r?.test?.title}</strong>
+            <div className="meta">Score: {r.score} · Taken: {new Date(r.completedAt).toLocaleDateString()}</div>
           </li>
         ))}
       </ul>

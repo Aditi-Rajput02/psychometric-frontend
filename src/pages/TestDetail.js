@@ -53,7 +53,6 @@ const TestDetail = () => {
   };
 
   if (!test) return <div className="container">Loading...</div>;
-
   if (alreadyCompleted) {
     return (
       <div className="container">
